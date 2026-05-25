@@ -1,0 +1,508 @@
+[
+  {
+    "id": "blind-core-combination-over-strength",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳其“重组合、轻旺衰，以象定事”的方法论。"
+    },
+    "domain": "personality",
+    "category": "core_method",
+    "conditions": { "tags": ["peer_active", "resource_active"] },
+    "analysis": {
+      "principle": "先看原局组合与作用路径，再看岁运触发；不只用旺衰下结论。",
+      "summary": "盘面里同类与印气同时显，人的底层反应多重安全感、熟悉路径与既有关系。",
+      "keywords": ["组合", "路径", "原局"],
+      "cautions": ["不要只凭单个强弱信号判断全局"],
+      "opportunities": ["适合把关系、人脉、经验变成稳定支点"]
+    },
+    "display": {
+      "title": "先看棋形",
+      "template": "这局要先看棋形，不急着数一枚子的轻重；棋形顺了，路就能看清。"
+    }
+  },
+  {
+    "id": "blind-career-official-resource-flow",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳财官印流通与官印相生的事业象。"
+    },
+    "domain": "career",
+    "category": "official_resource",
+    "conditions": { "tags": ["official_active", "resource_active"] },
+    "analysis": {
+      "principle": "官印相连时，事业多借平台、规则、文书、资质成事。",
+      "summary": "事业气象偏正式，适合在有制度、有名分、有流程的场域里积累位置。",
+      "keywords": ["平台", "资质", "名分"],
+      "cautions": ["流程不清时不要急着担责"],
+      "opportunities": ["适合争取证书、职级、正式合作或管理权限"]
+    },
+    "display": {
+      "title": "印随官行",
+      "template": "事业像印章跟着文书走，手续越清楚，台阶越容易站稳。"
+    }
+  },
+  {
+    "id": "blind-career-output-skill",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳食伤得用多技术营生、表达与自由职业倾向。"
+    },
+    "domain": "career",
+    "category": "skill_expression",
+    "conditions": { "tags": ["output_active"] },
+    "analysis": {
+      "principle": "食伤为手艺、表达、输出，得用时靠技能与作品打开局面。",
+      "summary": "事业不宜只靠等待安排，更适合拿作品、技术、表达来换空间。",
+      "keywords": ["手艺", "表达", "作品"],
+      "cautions": ["想法多时要落到可交付成果"],
+      "opportunities": ["适合内容、技术、销售、咨询、创意型路径"]
+    },
+    "display": {
+      "title": "凭手开门",
+      "template": "这条事业线像靠手艺开门，光有想法不够，要让别人看见成品。"
+    }
+  },
+  {
+    "id": "blind-career-metal-water-trade",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳五行行业象：金水偏金融、物流、贸易、信贷等。"
+    },
+    "domain": "career",
+    "category": "industry_image",
+    "conditions": { "tags": ["metal_water_visible"] },
+    "analysis": {
+      "principle": "金水显时，行业象多见流通、金融、物流、交易、信息传递。",
+      "summary": "事业适合围绕资源流动、信息流转、撮合交易或冷静分析展开。",
+      "keywords": ["流通", "交易", "信息"],
+      "cautions": ["高杠杆与口头承诺要格外谨慎"],
+      "opportunities": ["适合供应链、金融助理、贸易、数据、咨询等方向"]
+    },
+    "display": {
+      "title": "水路见金",
+      "template": "这条路像水路里有金，适合做流动的事，但每一道闸门都要看清。"
+    }
+  },
+  {
+    "id": "blind-career-wood-fire-culture",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳五行行业象：木火偏文职、美业、教育、传播。"
+    },
+    "domain": "career",
+    "category": "industry_image",
+    "conditions": { "tags": ["wood_fire_visible"] },
+    "analysis": {
+      "principle": "木火显时，行业象多见教育、传播、文职、美业、设计与展示。",
+      "summary": "事业宜走被看见、被理解、能持续生发的路线。",
+      "keywords": ["传播", "审美", "生发"],
+      "cautions": ["热度高时要留住复盘和流程"],
+      "opportunities": ["适合教学、策划、设计、品牌、内容表达"]
+    },
+    "display": {
+      "title": "木火通明",
+      "template": "这路子像灯下有枝，既要长出来，也要照得见。"
+    }
+  },
+  {
+    "id": "blind-money-wealth-star-active",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳财星代表资源、欲望、流动与现实收益。"
+    },
+    "domain": "money",
+    "category": "wealth_star",
+    "conditions": { "tags": ["wealth_active"] },
+    "analysis": {
+      "principle": "财星入局，重点看财从何来、由谁取、能否守。",
+      "summary": "资源流动感强，适合盘点进出、合同、合作和可兑现的路径。",
+      "keywords": ["进出", "兑现", "合作"],
+      "cautions": ["不要把看起来热闹的机会当成已经落袋"],
+      "opportunities": ["适合做预算、谈分成、整理客户与渠道"]
+    },
+    "display": {
+      "title": "财看水路",
+      "template": "财不只看有无，更看水往哪里流；渠修好了，才知道能留多少。"
+    }
+  },
+  {
+    "id": "blind-money-peer-competes-wealth",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳比劫见财时资源被分、合作竞争并存的象。"
+    },
+    "domain": "money",
+    "category": "peer_wealth",
+    "conditions": { "tags": ["peer_active", "wealth_active"] },
+    "analysis": {
+      "principle": "比劫与财同场时，常见合伙、竞争、分账、朋友牵动资源。",
+      "summary": "钱财议题容易与同辈、伙伴、人情往来绑在一起。",
+      "keywords": ["分账", "伙伴", "边界"],
+      "cautions": ["合伙前先写清权责与退出条件"],
+      "opportunities": ["适合多人协作，但要把账目透明化"]
+    },
+    "display": {
+      "title": "同舟分水",
+      "template": "有人同舟是助力，也会分水；账清了，船才走得稳。"
+    }
+  },
+  {
+    "id": "blind-money-wealth-storage-opened",
+    "source": {
+      "title": "盲派精髓大全：盲派八字",
+      "url": "https://bazitalk.com/category/bazizhishi/7764.html",
+      "note": "归纳财坐库、岁运冲库时资源被打开的说法。"
+    },
+    "domain": "money",
+    "category": "storage",
+    "conditions": { "tags": ["earth_storage_visible"], "periods": ["annual", "monthly"] },
+    "analysis": {
+      "principle": "辰戌丑未为库，遇冲动时，原先封存的资源、账目、机会会被打开。",
+      "summary": "流年流月若动到库气，适合清账、盘资产、谈旧资源。",
+      "keywords": ["库气", "旧账", "盘点"],
+      "cautions": ["打开库门时也要防支出同步增多"],
+      "opportunities": ["适合整理资产、库存、合同、旧客户"]
+    },
+    "display": {
+      "title": "库门有声",
+      "template": "像旧库门被风推了一下，里面有东西，也有灰尘，先点灯再伸手。"
+    }
+  },
+  {
+    "id": "blind-marriage-spouse-palace-prefers-stillness",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳夫妻宫喜静，逢冲破穿多见关系波动。"
+    },
+    "domain": "marriage",
+    "category": "spouse_palace",
+    "conditions": { "tags": ["spouse_palace_moved"] },
+    "analysis": {
+      "principle": "日支为夫妻宫，流年流月冲动时，关系议题容易被推到台前。",
+      "summary": "关系温度需要慢慢调，不宜在波动期用一句话定成败。",
+      "keywords": ["关系温度", "宫位被动", "慢谈"],
+      "cautions": ["避免把临时情绪说成长期结论"],
+      "opportunities": ["适合重新约定边界、时间分配和共同计划"]
+    },
+    "display": {
+      "title": "灯影微摇",
+      "template": "关系像桌上的灯，被风碰到时先护灯，不急着评屋子好坏。"
+    }
+  },
+  {
+    "id": "blind-marriage-official-mixed",
+    "source": {
+      "title": "八字看婚姻",
+      "url": "https://bazitalk.com/category/kanhunyin/8620.html",
+      "note": "归纳官杀混杂、感情选择复杂的婚恋象。"
+    },
+    "domain": "marriage",
+    "category": "official_mixed",
+    "conditions": { "gender": ["female"], "tags": ["official_active"], "riskLevel": ["medium", "high"] },
+    "analysis": {
+      "principle": "女命看伴侣多取官杀，官杀信号杂而岁运又动时，关系选择容易变复杂。",
+      "summary": "感情上容易出现期待不一致、节奏不一致或关系边界不够清楚。",
+      "keywords": ["选择", "边界", "确认"],
+      "cautions": ["少用猜测补空白，重要约定要落字"],
+      "opportunities": ["适合确认彼此身份、时间表和现实安排"]
+    },
+    "display": {
+      "title": "两声入耳",
+      "template": "感情里像同时听见两种声响，先分清哪一声是真的靠近。"
+    }
+  },
+  {
+    "id": "blind-marriage-wealth-mixed",
+    "source": {
+      "title": "盲派八字口诀，轻松断婚姻顺逆",
+      "url": "https://bazitalk.com/category/kanhunyin/11052.html",
+      "note": "归纳男命正偏财并见时，关系与资源欲望交织的传统说法。"
+    },
+    "domain": "marriage",
+    "category": "wealth_mixed",
+    "conditions": { "gender": ["male"], "tags": ["wealth_active"], "riskLevel": ["medium", "high"] },
+    "analysis": {
+      "principle": "男命以财星看伴侣与现实欲望，财象杂而被岁运搅动时，要看关系边界。",
+      "summary": "感情与资源安排容易互相牵动，清楚比热闹更重要。",
+      "keywords": ["现实安排", "边界", "取舍"],
+      "cautions": ["不宜让暧昧、人情、金钱混在一张账上"],
+      "opportunities": ["适合把共同支出、承诺、身份说清"]
+    },
+    "display": {
+      "title": "花影隔帘",
+      "template": "关系里若花影太多，就要先把帘子卷起，看清哪一枝该留。"
+    }
+  },
+  {
+    "id": "blind-marriage-timing-combination",
+    "source": {
+      "title": "江湖盲派八字算命秘籍",
+      "url": "https://bazitalk.com/category/koujue/9669.html",
+      "note": "归纳岁运合冲配偶星、配偶宫时关系动。"
+    },
+    "domain": "marriage",
+    "category": "timing",
+    "conditions": { "tags": ["spouse_palace_moved"], "periods": ["annual", "monthly"] },
+    "analysis": {
+      "principle": "流年流月对配偶宫有合冲时，关系事件容易显化。",
+      "summary": "当下更像关系被点名的一段时间，适合观察互动是否能落到现实。",
+      "keywords": ["动婚", "合冲", "显化"],
+      "cautions": ["不要只看气氛，也要看行动是否稳定"],
+      "opportunities": ["适合推进确认、修补、见家人或重谈规则"]
+    },
+    "display": {
+      "title": "门环被扣",
+      "template": "关系的门环被轻轻扣响，开不开门不急，先听清来意。"
+    }
+  },
+  {
+    "id": "blind-health-resource-heavy",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳印、食、禄为身心福气与承载力的框架。"
+    },
+    "domain": "health",
+    "category": "resource_body",
+    "conditions": { "tags": ["resource_active"] },
+    "analysis": {
+      "principle": "印象关乎承载、休养、保护；印气过重或受扰时，身心节律要先稳。",
+      "summary": "身心状态更适合养护式推进，不宜长期透支。",
+      "keywords": ["休养", "承载", "节律"],
+      "cautions": ["睡眠、饮食和情绪缓冲不要被压缩"],
+      "opportunities": ["适合建立固定作息、轻运动和整理环境"]
+    },
+    "display": {
+      "title": "先护灯油",
+      "template": "灯要亮，先看灯油；人要走远，也要先把气息养匀。"
+    }
+  },
+  {
+    "id": "blind-health-output-overflow",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳食伤无制时表达、欲望、耗散较明显。"
+    },
+    "domain": "health",
+    "category": "output_overflow",
+    "conditions": { "tags": ["output_active"], "riskLevel": ["medium", "high"] },
+    "analysis": {
+      "principle": "食伤过动时，输出、表达、消耗同步增加。",
+      "summary": "这段时间容易忙、想得多、说得多，身体需要留恢复窗口。",
+      "keywords": ["消耗", "恢复", "留白"],
+      "cautions": ["避免连续熬夜或长期情绪外放"],
+      "opportunities": ["适合减少无效沟通，把输出变成有节奏的作品"]
+    },
+    "display": {
+      "title": "火口留风",
+      "template": "火要有风，也要有炉；只顾往外烧，炉壁会先发烫。"
+    }
+  },
+  {
+    "id": "blind-health-earth-storage",
+    "source": {
+      "title": "盲派命理",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B2%E6%B4%BE%E5%91%BD%E7%90%86",
+      "note": "结合三垣、身宫与身体/财运信息的框架，归纳土库重时重养护。"
+    },
+    "domain": "health",
+    "category": "storage_body",
+    "conditions": { "tags": ["earth_storage_visible"] },
+    "analysis": {
+      "principle": "土库重，事情容易积在身体、环境、账目与情绪里。",
+      "summary": "健康主题宜从清理、减负、规律饮食与轻量活动入手。",
+      "keywords": ["减负", "清理", "规律"],
+      "cautions": ["不要让压力长期堆在一个角落"],
+      "opportunities": ["适合体检预约、整理居住环境、调作息"]
+    },
+    "display": {
+      "title": "松土见气",
+      "template": "土压久了要松一松，气一通，人就不那么沉。"
+    }
+  },
+  {
+    "id": "blind-children-output-star",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳食伤为输出、成果、子女缘的常见取象。"
+    },
+    "domain": "children",
+    "category": "children_output",
+    "conditions": { "tags": ["output_active"] },
+    "analysis": {
+      "principle": "食伤可取子女、作品、表达与传承之象。",
+      "summary": "子女主题也可看作成果与陪伴，重在持续输出和温和引导。",
+      "keywords": ["陪伴", "成果", "表达"],
+      "cautions": ["不要把期待压得太满"],
+      "opportunities": ["适合教育陪伴、作品发布、长期培养"]
+    },
+    "display": {
+      "title": "新枝要光",
+      "template": "新枝不是一夜成林，给光、给水，也给它自己的方向。"
+    }
+  },
+  {
+    "id": "blind-children-official-male",
+    "source": {
+      "title": "盲派八字央企高管的八字",
+      "url": "https://blog.csdn.net/ttx877/article/details/153602797",
+      "note": "归纳男命以官杀看子女星、时柱状态看子女关系的案例思路。"
+    },
+    "domain": "children",
+    "category": "children_star",
+    "conditions": { "gender": ["male"], "tags": ["official_active"] },
+    "analysis": {
+      "principle": "部分盲派案例以男命官杀取子女星，并参考时柱是否安稳。",
+      "summary": "子女/晚辈缘分要看责任感与时间投入，越有秩序越容易有回应。",
+      "keywords": ["责任", "晚辈", "时柱"],
+      "cautions": ["不要只给要求，也要给稳定陪伴"],
+      "opportunities": ["适合建立家庭节奏、教育计划、亲子承诺"]
+    },
+    "display": {
+      "title": "时上有灯",
+      "template": "晚辈这一路像时辰里的灯，亮不亮，常看你愿不愿意按时添油。"
+    }
+  },
+  {
+    "id": "blind-annual-twelve-gods-qinglong",
+    "source": {
+      "title": "盲派命理",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B2%E6%B4%BE%E5%91%BD%E7%90%86",
+      "note": "归纳盲派十二神中青龙为学业、事业、驿马的象。"
+    },
+    "domain": "annual",
+    "category": "twelve_gods",
+    "conditions": { "riskLevel": ["low"], "periods": ["annual"] },
+    "analysis": {
+      "principle": "流年气顺时，可借青龙之象看学习、事业、外出与机会移动。",
+      "summary": "这一年适合动起来，把学习、出行、项目推进放到前面。",
+      "keywords": ["青龙", "学习", "移动"],
+      "cautions": ["动中仍要保留计划表"],
+      "opportunities": ["适合考试、进修、出差、换环境"]
+    },
+    "display": {
+      "title": "青龙过岸",
+      "template": "这一年像青龙过岸，宜动、宜学、宜把机会带到新的地方。"
+    }
+  },
+  {
+    "id": "blind-annual-twelve-gods-dahao",
+    "source": {
+      "title": "盲派命理",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B2%E6%B4%BE%E5%91%BD%E7%90%86",
+      "note": "归纳盲派十二神中大耗主支出、压力与意外变动的象，并改写为安全表达。"
+    },
+    "domain": "annual",
+    "category": "twelve_gods",
+    "conditions": { "riskLevel": ["high"], "periods": ["annual"] },
+    "analysis": {
+      "principle": "流年压力高时，大耗象可转译为资源外流、计划被打断、负荷增加。",
+      "summary": "这一年宜控制预算、减少冒进，先把基本盘守住。",
+      "keywords": ["大耗", "守盘", "预算"],
+      "cautions": ["避免冲动投资、担保和高压承诺"],
+      "opportunities": ["适合止损、减负、重整账目"]
+    },
+    "display": {
+      "title": "风过账册",
+      "template": "这一年像风翻账册，先按住纸角，再看哪一页该重新整理。"
+    }
+  },
+  {
+    "id": "blind-monthly-combination-trigger",
+    "source": {
+      "title": "江湖盲派八字算命秘籍",
+      "url": "https://bazitalk.com/category/koujue/9669.html",
+      "note": "归纳流年六合、三合、冲合引动事件的判断方式。"
+    },
+    "domain": "monthly",
+    "category": "period_trigger",
+    "conditions": { "riskLevel": ["medium"], "periods": ["monthly"] },
+    "analysis": {
+      "principle": "流月作为触发层，常把原局已有主题推到日常细节里。",
+      "summary": "这个月宜看小事里的信号，别忽略沟通、账目与约定。",
+      "keywords": ["触发", "细节", "约定"],
+      "cautions": ["小误会要早说开"],
+      "opportunities": ["适合跟进、复盘、补文件、修关系"]
+    },
+    "display": {
+      "title": "月令敲窗",
+      "template": "这个月像有人轻敲窗，不是大事先到，而是细节先出声。"
+    }
+  },
+  {
+    "id": "blind-personality-real-resource",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳印星真实时慈悲守信、虚浮时计较的心性判断。"
+    },
+    "domain": "personality",
+    "category": "ten_god_mind",
+    "conditions": { "tags": ["resource_active"] },
+    "analysis": {
+      "principle": "印星可看保护、学习、信任、长辈缘与内在安全感。",
+      "summary": "性格里有重情、重安全、重依据的一面，适合慢热深耕。",
+      "keywords": ["信任", "依据", "慢热"],
+      "cautions": ["别让顾虑变成拖延"],
+      "opportunities": ["适合读书、整理知识、建立稳定关系"]
+    },
+    "display": {
+      "title": "书灯在侧",
+      "template": "心性像书灯在侧，慢慢照、慢慢信，不必急着把答案说满。"
+    }
+  },
+  {
+    "id": "blind-personality-peer-rooted",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳比劫有根时直率仗义，也需避免轻信。"
+    },
+    "domain": "personality",
+    "category": "ten_god_mind",
+    "conditions": { "tags": ["peer_active"] },
+    "analysis": {
+      "principle": "比劫可看同辈、自我、行动与竞争意识。",
+      "summary": "为人有直接、讲义气、愿意自己扛事的一面。",
+      "keywords": ["直接", "同辈", "行动"],
+      "cautions": ["人情往来里要留边界"],
+      "opportunities": ["适合组队、执行、建立个人招牌"]
+    },
+    "display": {
+      "title": "肩上有力",
+      "template": "肩上有力的人走路不慢，只是遇到同行人，也要分清路和担子。"
+    }
+  },
+  {
+    "id": "blind-personality-four-cardinals",
+    "source": {
+      "title": "盲派八字断事精要",
+      "url": "https://bazitalk.com/category/bazizhishi/11381.html",
+      "note": "归纳子午卯酉齐或多见时个性执拗、立场鲜明的象。"
+    },
+    "domain": "personality",
+    "category": "branch_image",
+    "conditions": { "tags": ["cardinal_branches_visible"] },
+    "analysis": {
+      "principle": "子午卯酉为四正，显时多见审美、立场、人缘与执拗并存。",
+      "summary": "性格有鲜明方向感，不喜欢含糊，也容易被强烈感受牵动。",
+      "keywords": ["立场", "审美", "鲜明"],
+      "cautions": ["观点很清楚时，也给别人留一点转圜"],
+      "opportunities": ["适合做需要风格、判断、表达的事情"]
+    },
+    "display": {
+      "title": "四门见光",
+      "template": "四门见光的人，眼里有方向；光太直时，也要给影子留位置。"
+    }
+  }
+]

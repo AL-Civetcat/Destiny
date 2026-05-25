@@ -1,0 +1,138 @@
+[
+  {
+    "id": "bazi-personality-wood",
+    "method": "bazi_blind_style",
+    "domain": "personality",
+    "conditions": { "topics": ["personality"], "elements": ["wood"] },
+    "result": {
+      "summary": "木气显处，人的反应多带生发之意，适合用规划、学习和关系经营打开局面。",
+      "keywords": ["生发", "规划", "人缘"],
+      "tone": "open",
+      "cautions": ["节奏太满时容易分散"],
+      "opportunities": ["适合用长期习惯托住好运"]
+    },
+    "display": {
+      "title": "春木成章",
+      "template": "这张盘的底色像春木抽枝，思路要往上走，事情也怕一时催得太急。"
+    }
+  },
+  {
+    "id": "bazi-personality-fire",
+    "method": "bazi_blind_style",
+    "domain": "personality",
+    "conditions": { "topics": ["personality"], "elements": ["fire"] },
+    "result": {
+      "summary": "火气显处，表达、感受和现场判断较强，适合被看见，也需要留白降温。",
+      "keywords": ["表达", "热度", "灵感"],
+      "tone": "warming",
+      "cautions": ["情绪高处宜慢半拍"],
+      "opportunities": ["适合展示、传播、创意型场景"]
+    },
+    "display": {
+      "title": "灯火有信",
+      "template": "这张盘有灯火照人的象，走到人群里容易有回应，只是火候要守得均匀。"
+    }
+  },
+  {
+    "id": "bazi-career-official",
+    "method": "bazi_blind_style",
+    "domain": "career",
+    "conditions": { "topics": ["career"], "tenGods": ["正官", "七杀"] },
+    "result": {
+      "summary": "官杀被引动时，事业主题多落在规则、职责、压力与位置变化上。",
+      "keywords": ["位置", "规则", "担责"],
+      "tone": "focused",
+      "cautions": ["不要用硬碰硬处理关系压力"],
+      "opportunities": ["适合争取清晰职权和稳定合作"]
+    },
+    "display": {
+      "title": "阶前有令",
+      "template": "事业线上有台阶和规矩同来，越是把边界理清，越容易让位置稳下来。"
+    }
+  },
+  {
+    "id": "bazi-money-wealth",
+    "method": "bazi_blind_style",
+    "domain": "money",
+    "conditions": { "topics": ["money"], "tenGods": ["正财", "偏财"] },
+    "result": {
+      "summary": "财星有感时，资源流动变明显，适合做预算、盘点和轻量扩张。",
+      "keywords": ["资源", "流动", "盘点"],
+      "tone": "steady",
+      "cautions": ["不要把短期热度当长期承诺"],
+      "opportunities": ["适合整理现金流、合同和合作边界"]
+    },
+    "display": {
+      "title": "水到渠边",
+      "template": "钱财不是一阵风，而像水路要修渠；渠清了，流动自然看得见。"
+    }
+  },
+  {
+    "id": "bazi-health-earth-water",
+    "method": "bazi_blind_style",
+    "domain": "health",
+    "conditions": { "topics": ["health"], "elements": ["earth", "water"] },
+    "result": {
+      "summary": "土水偏重时，身心负荷与作息节律要放在前面，宜轻食、早睡、少拖延。",
+      "keywords": ["作息", "负荷", "节律"],
+      "tone": "careful",
+      "cautions": ["不宜长期透支精神和睡眠"],
+      "opportunities": ["适合建立温和稳定的生活节奏"]
+    },
+    "display": {
+      "title": "土润水藏",
+      "template": "身体这块更像土要松、水要清，节律一顺，整个人的气色就容易回来。"
+    }
+  },
+  {
+    "id": "annual-supportive",
+    "method": "bazi_blind_style",
+    "domain": "annual",
+    "conditions": { "favorableElements": ["wood", "fire"] },
+    "result": {
+      "summary": "流年气息能接住命盘所需，适合主动铺路、扩大连接。",
+      "keywords": ["铺路", "连接", "启动"],
+      "tone": "open",
+      "cautions": ["仍要留意承诺过满"],
+      "opportunities": ["适合开启学习、合作和公开表达"]
+    },
+    "display": {
+      "title": "岁光可借",
+      "template": "这一年的风向比较能借力，适合把想了很久的事情往前推一小步。"
+    }
+  },
+  {
+    "id": "annual-pressure",
+    "method": "bazi_blind_style",
+    "domain": "annual",
+    "conditions": { "riskLevel": ["high"] },
+    "result": {
+      "summary": "流年与原局摩擦较明显，宜收束战线，先稳住节奏和边界。",
+      "keywords": ["收束", "边界", "缓行"],
+      "tone": "careful",
+      "cautions": ["不宜在情绪高处做长期决定"],
+      "opportunities": ["适合整理旧账、修正流程、减轻负荷"]
+    },
+    "display": {
+      "title": "风紧宜藏",
+      "template": "这一年风声偏紧，不是不能走，而是要把衣襟系好再过桥。"
+    }
+  },
+  {
+    "id": "monthly-steady",
+    "method": "bazi_blind_style",
+    "domain": "monthly",
+    "conditions": { "riskLevel": ["low", "medium"] },
+    "result": {
+      "summary": "流月主题偏向调整与落实，适合把大方向拆成小动作。",
+      "keywords": ["落实", "调整", "小步"],
+      "tone": "steady",
+      "cautions": ["不要被零碎消息带乱"],
+      "opportunities": ["适合复盘、跟进、修补关系细节"]
+    },
+    "display": {
+      "title": "月影可循",
+      "template": "这个月不必求大开大合，把脚下的路照清楚，事情自然能往前挪。"
+    }
+  }
+]
