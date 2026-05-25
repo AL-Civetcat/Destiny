@@ -1,0 +1,335 @@
+{
+  "_meta": {
+    "file": "01-stems-branches.json",
+    "description": "天干地支基础对照表：五行、阴阳、藏干、方位、季节等属性",
+    "version": "1.0"
+  },
+
+  "heavenlyStems": [
+    {
+      "stem": "甲", "index": 0, "pinyin": "jiǎ",
+      "element": "wood", "yin_yang": "yang",
+      "nature": "阳木，参天大树，生发向上，主导进取",
+      "personality": "领导欲强，富开创精神，重视原则，有时固执",
+      "body": "胆、头、筋",
+      "season": "spring", "direction": "east",
+      "color": "青绿", "number": 3
+    },
+    {
+      "stem": "乙", "index": 1, "pinyin": "yǐ",
+      "element": "wood", "yin_yang": "yin",
+      "nature": "阴木，花草藤蔓，柔韧依附，主关系经营",
+      "personality": "善变通，富外交手腕，温和中有韧性，重人情",
+      "body": "肝、颈项、筋膜",
+      "season": "spring", "direction": "east",
+      "color": "青绿", "number": 3
+    },
+    {
+      "stem": "丙", "index": 2, "pinyin": "bǐng",
+      "element": "fire", "yin_yang": "yang",
+      "nature": "阳火，太阳烈日，光明外向，主表达热情",
+      "personality": "热情大方，喜被关注，情绪外露，有感染力",
+      "body": "小肠、肩、血脉",
+      "season": "summer", "direction": "south",
+      "color": "红", "number": 2
+    },
+    {
+      "stem": "丁", "index": 3, "pinyin": "dīng",
+      "element": "fire", "yin_yang": "yin",
+      "nature": "阴火，灯烛星光，精细内敛，主思维洞察",
+      "personality": "敏感细腻，内在热情，洞察力强，有艺术气质",
+      "body": "心、眼目、血",
+      "season": "summer", "direction": "south",
+      "color": "红", "number": 2
+    },
+    {
+      "stem": "戊", "index": 4, "pinyin": "wù",
+      "element": "earth", "yin_yang": "yang",
+      "nature": "阳土，高山厚土，稳重包容，主承载守护",
+      "personality": "稳重可靠，包容性强，行动偏慢，重承诺",
+      "body": "胃、脊背、皮肤",
+      "season": "four_seasons", "direction": "center",
+      "color": "黄", "number": 5
+    },
+    {
+      "stem": "己", "index": 5, "pinyin": "jǐ",
+      "element": "earth", "yin_yang": "yin",
+      "nature": "阴土，田园湿土，细腻务实，主管理整合",
+      "personality": "细心务实，善于管理细节，有时多虑",
+      "body": "脾、腹部、肌肉",
+      "season": "four_seasons", "direction": "center",
+      "color": "黄", "number": 5
+    },
+    {
+      "stem": "庚", "index": 6, "pinyin": "gēng",
+      "element": "metal", "yin_yang": "yang",
+      "nature": "阳金，刀斧利器，刚直果断，主变革突破",
+      "personality": "刚直不阿，行事果决，重义气，有时过于强硬",
+      "body": "大肠、鼻、骨骼",
+      "season": "autumn", "direction": "west",
+      "color": "白", "number": 4
+    },
+    {
+      "stem": "辛", "index": 7, "pinyin": "xīn",
+      "element": "metal", "yin_yang": "yin",
+      "nature": "阴金，珠玉首饰，精细内秀，主审美品质",
+      "personality": "重细节，有品味，内心敏感，自尊心强",
+      "body": "肺、皮肤、牙齿",
+      "season": "autumn", "direction": "west",
+      "color": "白", "number": 4
+    },
+    {
+      "stem": "壬", "index": 8, "pinyin": "rén",
+      "element": "water", "yin_yang": "yang",
+      "nature": "阳水，江海大河，开阔流动，主智慧与机变",
+      "personality": "聪慧好学，思维开阔，善社交，喜自由",
+      "body": "膀胱、耳、骨髓",
+      "season": "winter", "direction": "north",
+      "color": "黑", "number": 1
+    },
+    {
+      "stem": "癸", "index": 9, "pinyin": "guǐ",
+      "element": "water", "yin_yang": "yin",
+      "nature": "阴水，雨露泉水，渗透细腻，主直觉与内省",
+      "personality": "直觉敏锐，内敛深思，情感丰富，重精神感受",
+      "body": "肾、生殖系统、耳",
+      "season": "winter", "direction": "north",
+      "color": "黑", "number": 1
+    }
+  ],
+
+  "earthlyBranches": [
+    {
+      "branch": "子", "index": 0, "pinyin": "zǐ",
+      "element": "water", "yin_yang": "yang",
+      "month": 11, "monthName": "冬月（农历十一月）",
+      "hour_start": 23, "hour_end": 1,
+      "season": "winter", "direction": "north",
+      "animal": "鼠",
+      "hiddenStems": [
+        { "stem": "癸", "element": "water", "weight": 100, "role": "主气" }
+      ],
+      "nature": "纯水之地，冬至之月，水气最盛",
+      "lifeStage": {
+        "wood": "沐浴", "fire": "胎", "earth": "墓", "metal": "死", "water": "帝旺"
+      }
+    },
+    {
+      "branch": "丑", "index": 1, "pinyin": "chǒu",
+      "element": "earth", "yin_yang": "yin",
+      "month": 12, "monthName": "腊月（农历十二月）",
+      "hour_start": 1, "hour_end": 3,
+      "season": "winter", "direction": "northeast",
+      "animal": "牛",
+      "hiddenStems": [
+        { "stem": "己", "element": "earth", "weight": 60, "role": "主气" },
+        { "stem": "癸", "element": "water", "weight": 30, "role": "中气" },
+        { "stem": "辛", "element": "metal", "weight": 10, "role": "余气" }
+      ],
+      "nature": "湿土之库，水木之墓，金水同藏，寒气渐退",
+      "lifeStage": {
+        "wood": "墓", "fire": "养", "earth": "冠带", "metal": "养", "water": "墓"
+      },
+      "_note": "丑为水库，水在丑月为'休'而非'死'，丑藏癸水有根"
+    },
+    {
+      "branch": "寅", "index": 2, "pinyin": "yín",
+      "element": "wood", "yin_yang": "yang",
+      "month": 1, "monthName": "正月（农历一月）",
+      "hour_start": 3, "hour_end": 5,
+      "season": "spring", "direction": "northeast",
+      "animal": "虎",
+      "hiddenStems": [
+        { "stem": "甲", "element": "wood", "weight": 60, "role": "主气" },
+        { "stem": "丙", "element": "fire", "weight": 30, "role": "中气" },
+        { "stem": "戊", "element": "earth", "weight": 10, "role": "余气" }
+      ],
+      "nature": "阳木发地，春令之首，生发之气最盛",
+      "lifeStage": {
+        "wood": "长生", "fire": "长生", "earth": "绝", "metal": "绝", "water": "病"
+      }
+    },
+    {
+      "branch": "卯", "index": 3, "pinyin": "mǎo",
+      "element": "wood", "yin_yang": "yin",
+      "month": 2, "monthName": "二月（农历二月）",
+      "hour_start": 5, "hour_end": 7,
+      "season": "spring", "direction": "east",
+      "animal": "兔",
+      "hiddenStems": [
+        { "stem": "乙", "element": "wood", "weight": 100, "role": "主气" }
+      ],
+      "nature": "纯木之地，春分之月，阴木蓬勃",
+      "lifeStage": {
+        "wood": "帝旺", "fire": "沐浴", "earth": "胎", "metal": "胎", "water": "死"
+      }
+    },
+    {
+      "branch": "辰", "index": 4, "pinyin": "chén",
+      "element": "earth", "yin_yang": "yang",
+      "month": 3, "monthName": "三月（农历三月）",
+      "hour_start": 7, "hour_end": 9,
+      "season": "spring", "direction": "southeast",
+      "animal": "龙",
+      "hiddenStems": [
+        { "stem": "戊", "element": "earth", "weight": 60, "role": "主气" },
+        { "stem": "乙", "element": "wood", "weight": 30, "role": "中气" },
+        { "stem": "癸", "element": "water", "weight": 10, "role": "余气" }
+      ],
+      "nature": "湿土之库，木水之墓，春末藏水",
+      "lifeStage": {
+        "wood": "衰", "fire": "冠带", "earth": "冠带", "metal": "养", "water": "墓"
+      }
+    },
+    {
+      "branch": "巳", "index": 5, "pinyin": "sì",
+      "element": "fire", "yin_yang": "yin",
+      "month": 4, "monthName": "四月（农历四月）",
+      "hour_start": 9, "hour_end": 11,
+      "season": "summer", "direction": "southeast",
+      "animal": "蛇",
+      "hiddenStems": [
+        { "stem": "丙", "element": "fire", "weight": 60, "role": "主气" },
+        { "stem": "庚", "element": "metal", "weight": 30, "role": "中气" },
+        { "stem": "戊", "element": "earth", "weight": 10, "role": "余气" }
+      ],
+      "nature": "阴火之地，夏令之首，火气渐盛，金长生于此",
+      "lifeStage": {
+        "wood": "死", "fire": "帝旺", "earth": "长生", "metal": "长生", "water": "胎"
+      }
+    },
+    {
+      "branch": "午", "index": 6, "pinyin": "wǔ",
+      "element": "fire", "yin_yang": "yang",
+      "month": 5, "monthName": "五月（农历五月）",
+      "hour_start": 11, "hour_end": 13,
+      "season": "summer", "direction": "south",
+      "animal": "马",
+      "hiddenStems": [
+        { "stem": "丁", "element": "fire", "weight": 70, "role": "主气" },
+        { "stem": "己", "element": "earth", "weight": 30, "role": "中气" }
+      ],
+      "nature": "纯火之地，夏至之月，火气最盛，午中藏己",
+      "lifeStage": {
+        "wood": "病", "fire": "帝旺", "earth": "帝旺", "metal": "死", "water": "胎"
+      }
+    },
+    {
+      "branch": "未", "index": 7, "pinyin": "wèi",
+      "element": "earth", "yin_yang": "yin",
+      "month": 6, "monthName": "六月（农历六月）",
+      "hour_start": 13, "hour_end": 15,
+      "season": "summer", "direction": "southwest",
+      "animal": "羊",
+      "hiddenStems": [
+        { "stem": "己", "element": "earth", "weight": 60, "role": "主气" },
+        { "stem": "丁", "element": "fire", "weight": 30, "role": "中气" },
+        { "stem": "乙", "element": "wood", "weight": 10, "role": "余气" }
+      ],
+      "nature": "燥土之库，木火之墓，夏末余热",
+      "lifeStage": {
+        "wood": "墓", "fire": "衰", "earth": "冠带", "metal": "养", "water": "绝"
+      }
+    },
+    {
+      "branch": "申", "index": 8, "pinyin": "shēn",
+      "element": "metal", "yin_yang": "yang",
+      "month": 7, "monthName": "七月（农历七月）",
+      "hour_start": 15, "hour_end": 17,
+      "season": "autumn", "direction": "west",
+      "animal": "猴",
+      "hiddenStems": [
+        { "stem": "庚", "element": "metal", "weight": 60, "role": "主气" },
+        { "stem": "壬", "element": "water", "weight": 30, "role": "中气" },
+        { "stem": "戊", "element": "earth", "weight": 10, "role": "余气" }
+      ],
+      "nature": "阳金之地，秋令之首，金气当旺，水长生于此",
+      "lifeStage": {
+        "wood": "绝", "fire": "病", "earth": "病", "metal": "长生", "water": "长生"
+      }
+    },
+    {
+      "branch": "酉", "index": 9, "pinyin": "yǒu",
+      "element": "metal", "yin_yang": "yin",
+      "month": 8, "monthName": "八月（农历八月）",
+      "hour_start": 17, "hour_end": 19,
+      "season": "autumn", "direction": "west",
+      "animal": "鸡",
+      "hiddenStems": [
+        { "stem": "辛", "element": "metal", "weight": 100, "role": "主气" }
+      ],
+      "nature": "纯金之地，秋分之月，金气最旺",
+      "lifeStage": {
+        "wood": "胎", "fire": "死", "earth": "死", "metal": "帝旺", "water": "沐浴"
+      }
+    },
+    {
+      "branch": "戌", "index": 10, "pinyin": "xū",
+      "element": "earth", "yin_yang": "yang",
+      "month": 9, "monthName": "九月（农历九月）",
+      "hour_start": 19, "hour_end": 21,
+      "season": "autumn", "direction": "northwest",
+      "animal": "狗",
+      "hiddenStems": [
+        { "stem": "戊", "element": "earth", "weight": 60, "role": "主气" },
+        { "stem": "辛", "element": "metal", "weight": 30, "role": "中气" },
+        { "stem": "丁", "element": "fire", "weight": 10, "role": "余气" }
+      ],
+      "nature": "燥土之库，金火之墓，秋末藏火",
+      "lifeStage": {
+        "wood": "养", "fire": "墓", "earth": "冠带", "metal": "衰", "water": "养"
+      }
+    },
+    {
+      "branch": "亥", "index": 11, "pinyin": "hài",
+      "element": "water", "yin_yang": "yin",
+      "month": 10, "monthName": "十月（农历十月）",
+      "hour_start": 21, "hour_end": 23,
+      "season": "winter", "direction": "north",
+      "animal": "猪",
+      "hiddenStems": [
+        { "stem": "壬", "element": "water", "weight": 70, "role": "主气" },
+        { "stem": "甲", "element": "wood", "weight": 30, "role": "中气" }
+      ],
+      "nature": "阴水之地，冬令之首，水木同藏，木长生于此",
+      "lifeStage": {
+        "wood": "长生", "fire": "绝", "earth": "绝", "metal": "病", "water": "长生"
+      }
+    }
+  ],
+
+  "sixtyJiaziCycle": {
+    "description": "六十甲子顺序表，index从0开始对应甲子",
+    "list": [
+      "甲子","乙丑","丙寅","丁卯","戊辰","己巳","庚午","辛未","壬申","癸酉",
+      "甲戌","乙亥","丙子","丁丑","戊寅","己卯","庚辰","辛巳","壬午","癸未",
+      "甲申","乙酉","丙戌","丁亥","戊子","己丑","庚寅","辛卯","壬辰","癸巳",
+      "甲午","乙未","丙申","丁酉","戊戌","己亥","庚子","辛丑","壬寅","癸卯",
+      "甲辰","乙巳","丙午","丁未","戊申","己酉","庚戌","辛亥","壬子","癸丑",
+      "甲寅","乙卯","丙辰","丁巳","戊午","己未","庚申","辛酉","壬戌","癸亥"
+    ]
+  },
+
+  "elementRelations": {
+    "generation": {
+      "description": "五行相生：生者为源，被生者得助",
+      "rules": [
+        { "from": "wood", "to": "fire", "label": "木生火" },
+        { "from": "fire", "to": "earth", "label": "火生土" },
+        { "from": "earth", "to": "metal", "label": "土生金" },
+        { "from": "metal", "to": "water", "label": "金生水" },
+        { "from": "water", "to": "wood", "label": "水生木" }
+      ]
+    },
+    "control": {
+      "description": "五行相克：克者为制，被克者受压",
+      "rules": [
+        { "from": "wood", "to": "earth", "label": "木克土" },
+        { "from": "earth", "to": "water", "label": "土克水" },
+        { "from": "water", "to": "fire", "label": "水克火" },
+        { "from": "fire", "to": "metal", "label": "火克金" },
+        { "from": "metal", "to": "wood", "label": "金克木" }
+      ]
+    }
+  }
+}

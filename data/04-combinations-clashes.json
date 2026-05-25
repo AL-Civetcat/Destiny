@@ -1,0 +1,149 @@
+{
+  "_meta": {
+    "file": "04-combinations-clashes.json",
+    "description": "天干合化、地支六合、三合、三会、六冲、三刑、六害、六穿完整数据，含现代解读"
+  },
+
+  "heavenlyStemCombinations": {
+    "description": "天干五合：两干相合，力量融化，有时合而化，有时合而不化",
+    "rules": [
+      { "stems": ["甲","己"], "element": "earth", "note": "甲己合化土——中正之合，两人合作时易妥协求稳" },
+      { "stems": ["乙","庚"], "element": "metal", "note": "乙庚合化金——仁义之合，柔克刚，规则与变通共存" },
+      { "stems": ["丙","辛"], "element": "water", "note": "丙辛合化水——威制之合，明暗结合，外热内深" },
+      { "stems": ["丁","壬"], "element": "wood", "note": "丁壬合化木——淫合，情感牵绊深，感情主题易显" },
+      { "stems": ["戊","癸"], "element": "fire", "note": "戊癸合化火——无情之合，现实与梦幻交织" }
+    ],
+    "interpretation": "天干合时，相关五行力量先被牵绊，能否化出新五行看月令与环境。合住的天干在原局中力量暂时被牵制，对应十神的作用力减弱。"
+  },
+
+  "branchSixCombinations": {
+    "description": "地支六合：两支相合，力量加强，感情、合作、机缘",
+    "rules": [
+      { "branches": ["子","丑"], "element": "earth", "note": "子丑合土——冬末稳固，合作偏务实" },
+      { "branches": ["寅","亥"], "element": "wood", "note": "寅亥合木——远缘相合，机缘从外部或长辈处来" },
+      { "branches": ["卯","戌"], "element": "fire", "note": "卯戌合火——情缘相合，感情主题明显" },
+      { "branches": ["辰","酉"], "element": "metal", "note": "辰酉合金——正式之合，适合确认关系、签约" },
+      { "branches": ["巳","申"], "element": "water", "note": "巳申合水——刑合并见，有摩擦但也有连结" },
+      { "branches": ["午","未"], "element": "fire_earth", "note": "午未合火土——温暖之合，日常生活主题" }
+    ],
+    "interpretation": "六合时两支气场相互吸引，对应领域容易有合作、缘分显现。流年流月遇六合原局，相关十神主题容易被激活。"
+  },
+
+  "branchThreeCombinations": {
+    "description": "地支三合局：三支合成一局，某五行力量大增",
+    "rules": [
+      { "branches": ["申","子","辰"], "element": "water", "name": "申子辰三合水局", "note": "水势大增，智慧、流动、情感主题明显" },
+      { "branches": ["亥","卯","未"], "element": "wood", "name": "亥卯未三合木局", "note": "木气旺盛，成长、规划、人缘主题显" },
+      { "branches": ["寅","午","戌"], "element": "fire", "name": "寅午戌三合火局", "note": "火势旺，表达、热情、事业推进力强" },
+      { "branches": ["巳","酉","丑"], "element": "metal", "name": "巳酉丑三合金局", "note": "金气聚，变革、决断、规则意识强" }
+    ],
+    "halfCombinations": [
+      { "branches": ["申","子"], "element": "water", "name": "申子半合水", "note": "半合力量减半，但仍有效" },
+      { "branches": ["子","辰"], "element": "water", "name": "子辰半合水" },
+      { "branches": ["亥","卯"], "element": "wood", "name": "亥卯半合木" },
+      { "branches": ["卯","未"], "element": "wood", "name": "卯未半合木" },
+      { "branches": ["寅","午"], "element": "fire", "name": "寅午半合火" },
+      { "branches": ["午","戌"], "element": "fire", "name": "午戌半合火" },
+      { "branches": ["巳","酉"], "element": "metal", "name": "巳酉半合金" },
+      { "branches": ["酉","丑"], "element": "metal", "name": "酉丑半合金" }
+    ],
+    "interpretation": "三合局成，对应五行在命盘中力量翻倍。流年流月如补上缺少的一支，原局半合可成三合局，相关主题集中显现。"
+  },
+
+  "branchThreeMeetings": {
+    "description": "地支三会方：同一季节三支齐聚，方位气场极盛",
+    "rules": [
+      { "branches": ["寅","卯","辰"], "element": "wood", "direction": "east", "season": "spring", "name": "东方木局" },
+      { "branches": ["巳","午","未"], "element": "fire", "direction": "south", "season": "summer", "name": "南方火局" },
+      { "branches": ["申","酉","戌"], "element": "metal", "direction": "west", "season": "autumn", "name": "西方金局" },
+      { "branches": ["亥","子","丑"], "element": "water", "direction": "north", "season": "winter", "name": "北方水局" }
+    ],
+    "interpretation": "三会方力量强于三合，方位气场极盛。命盘中出现三会，该五行几乎主导全局，对应领域极为突出，好坏皆偏极端。"
+  },
+
+  "branchSixClashes": {
+    "description": "地支六冲：两支相对，力量碰撞，主变动、冲突、分离",
+    "rules": [
+      { "branches": ["子","午"], "note": "子午冲——南北水火，情绪波动、住所变动易显" },
+      { "branches": ["丑","未"], "note": "丑未冲——两土库冲开，财库或旧账被翻动" },
+      { "branches": ["寅","申"], "note": "寅申冲——驿马相冲，行动快、变化多、奔波" },
+      { "branches": ["卯","酉"], "note": "卯酉冲——木金相克，事业或关系出现竞争摩擦" },
+      { "branches": ["辰","戌"], "note": "辰戌冲——两土库冲，地基变动，感情或财运翻动" },
+      { "branches": ["巳","亥"], "note": "巳亥冲——水火交战，思想与行动冲突，变化感强" }
+    ],
+    "interpretation": "冲主动，是变化的信号，不一定是坏事。日支被冲，配偶宫动；月支被冲，工作住所变；年支被冲，家庭或社会关系有变。流年冲原局，对应宫位主题显现变动。"
+  },
+
+  "branchThreePunishments": {
+    "description": "地支三刑：主是非、摩擦、内耗，也主医疗、法律",
+    "rules": [
+      {
+        "type": "持势之刑",
+        "branches": ["寅","巳","申"],
+        "note": "三者相互刑克，强者更强，弱者受压。主权势纷争、职场是非"
+      },
+      {
+        "type": "无恩之刑",
+        "branches": ["丑","戌","未"],
+        "note": "三土相刑，主人情伤、背信、亲近者带来的困扰"
+      },
+      {
+        "type": "无礼之刑",
+        "branches": ["子","卯"],
+        "note": "子卯相刑，主礼数失当、沟通失礼引发的摩擦"
+      },
+      {
+        "type": "自刑",
+        "branches": ["辰","午","酉","亥"],
+        "note": "同支自刑（如两个辰），主自我内耗、重复同样的问题"
+      }
+    ],
+    "interpretation": "刑不一定主凶，但主摩擦和需要处理的问题。三刑被流年触发时，相关主题（关系、职场、法律）容易出现需要面对的事件。医疗、手术在三刑年也相对多见。"
+  },
+
+  "branchSixHarms": {
+    "description": "地支六害（六穿）：两支暗中相伤，主暗损、背后阻力",
+    "rules": [
+      { "branches": ["子","未"], "note": "子未害——水土相害，情绪积压，关系有暗伤" },
+      { "branches": ["丑","午"], "note": "丑午害——合中带害，关系表面和睦内有嫌隙" },
+      { "branches": ["寅","巳"], "note": "寅巳害——木火合中相害，合作有隐患" },
+      { "branches": ["卯","辰"], "note": "卯辰害——比邻相害，近处之人易带来麻烦" },
+      { "branches": ["申","亥"], "note": "申亥害——金水相害，资源流失不明显" },
+      { "branches": ["酉","戌"], "note": "酉戌害——金土相害，身边事务暗中阻力" }
+    ],
+    "interpretation": "害比冲更隐性，主慢性消耗或背后的阻力。命盘中有六害组合，对应领域需要多留意非明显的隐患。"
+  },
+
+  "specialStructures": {
+    "description": "特殊组合结构",
+    "list": [
+      {
+        "name": "天克地冲",
+        "description": "两柱天干相克且地支相冲，主大变动，是命盘中最强烈的冲突信号",
+        "example": "甲子 vs 庚午：天干甲庚相克，地支子午相冲"
+      },
+      {
+        "name": "伏吟",
+        "description": "流年或大运与原局同干同支，主重复旧事、回头路、纠缠",
+        "example": "原局有甲子，流年又见甲子"
+      },
+      {
+        "name": "反吟",
+        "description": "流年与原局天克地冲，主大起伏，变动最为明显",
+        "example": "原局甲子，流年庚午"
+      },
+      {
+        "name": "四库全",
+        "description": "辰戌丑未四支全现，财库满，但也主过于保守或旧事纠缠"
+      },
+      {
+        "name": "四正全",
+        "description": "子午卯酉四支全现，个性强烈，立场鲜明，感受力强"
+      },
+      {
+        "name": "四生全",
+        "description": "寅申巳亥四支全现，变动多，机会多，奔波感强"
+      }
+    ]
+  }
+}
